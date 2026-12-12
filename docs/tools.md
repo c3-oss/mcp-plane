@@ -1,5 +1,7 @@
 # mcp-plane tool reference
 
+[Documentation index](README.md)
+
 Every tool returns a single text content block whose body is a minified JSON
 document. Read tools document whether they return the Plane API payload or a
 compact projection. Errors map to MCP tool-error results (`isError: true`) —

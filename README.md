@@ -1,11 +1,20 @@
-# mcp-plane
+[![CI][ci-shield]][ci-url]
+[![Release][release-shield]][release-url]
+[![GitHub tag][tag-shield]][tag-url]
 
-[![CI](https://github.com/c3-oss/mcp-plane/actions/workflows/ci.yml/badge.svg)](https://github.com/c3-oss/mcp-plane/actions/workflows/ci.yml)
-[![Release](https://github.com/c3-oss/mcp-plane/actions/workflows/release.yml/badge.svg)](https://github.com/c3-oss/mcp-plane/actions/workflows/release.yml)
-[![License: CC0 1.0](https://img.shields.io/badge/license-CC0%201.0-lightgrey.svg)](LICENSE)
+# `mcp-plane`
 
-mcp server (stdio) exposing the plane rest api as tools so an mcp client can
-drive plane directly.
+> work with Plane projects and issues from an MCP client
+
+`mcp-plane` runs over stdio. Each tool call maps to a request against the Plane REST API for your workspace.
+
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/mcp-plane/ci.yml?label=ci&logo=github&style=flat-square
+[ci-url]: https://github.com/c3-oss/mcp-plane/actions/workflows/ci.yml
+[release-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/mcp-plane/release.yml?label=release&logo=github&style=flat-square
+[release-url]: https://github.com/c3-oss/mcp-plane/actions/workflows/release.yml
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/mcp-plane.svg?logo=git&logoColor=FFF&style=flat-square
+[tag-url]: https://github.com/c3-oss/mcp-plane/tags
+
 
 ## Configuration
 
@@ -16,6 +25,7 @@ Set three environment variables:
 | `PLANE_API_TOKEN` | yes | — | personal access token from plane → settings → api tokens. placeholders like `changeme` are rejected. |
 | `PLANE_WORKSPACE` | yes | — | workspace slug (the value in plane urls). |
 | `PLANE_BASE_URL` | yes | — | self-hosted plane base url, no trailing slash. |
+
 
 ## Running
 
@@ -79,6 +89,7 @@ Or pointing at a locally-built binary:
 }
 ```
 
+
 ## Tools
 
 23 tools registered. See [`docs/tools.md`](docs/tools.md) for the full table
@@ -100,10 +111,12 @@ workspace identifier like `PROJ-7` for the by-identifier lookups).
 `plane_project_list` returns project ids and identifiers for project-scoped
 tools.
 
+
 ## Verifying
 
 See [`docs/verifying.md`](docs/verifying.md) for an end-to-end stdin/stdout
 probe and a manual smoke test.
+
 
 ## Development
 
@@ -121,6 +134,18 @@ just docker-build  # build the local docker image
 
 See [`AGENTS.md`](AGENTS.md) for the canonical project guide.
 
+
+## Documentation map
+
+[Documentation index](docs/README.md)
+
+- [Tool catalog](docs/tools.md)
+- [Request flow and components](docs/architecture.md)
+- [Verify a local build](docs/verifying.md)
+
+For repository conventions and local checks, see [`AGENTS.md`](AGENTS.md).
+
+
 ## License
 
 To the extent possible under law, [Caian Ertl][me] has waived __all copyright
@@ -131,6 +156,6 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [me]: https://github.com/upsetbit
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 [kopimi]: https://kopimi.com

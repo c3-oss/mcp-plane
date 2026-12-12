@@ -1,5 +1,7 @@
 # mcp-plane architecture
 
+[Documentation index](README.md)
+
 A one-page tour of how a tool call flows through the server.
 
 ```
