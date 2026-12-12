@@ -73,8 +73,12 @@ lint-vuln:
     @command -v govulncheck >/dev/null 2>&1 || { echo "govulncheck not in PATH — run 'just tools' to install it"; exit 127; }
     govulncheck ./...
 
+# exercise the configured Claude Code command with real stdin payloads
+test-hooks:
+    node --test .claude/hooks/guard-generated.test.cjs
+
 # focused non-Go quality gates
-quality: lint-md lint-links lint-secrets
+quality: lint-md lint-links lint-secrets test-hooks
 
 # local pre-push hook gate
 hooks-pre-push: quality
