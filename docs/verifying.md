@@ -1,5 +1,7 @@
 # verifying mcp-plane
 
+[Documentation index](README.md)
+
 ## Static gates
 
 Mirror of CI:

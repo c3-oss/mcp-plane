@@ -1,4 +1,4 @@
-# @c3-oss/mcp-plane
+# `@c3-oss/mcp-plane`
 
 MCP server (stdio) exposing the [Plane](https://plane.so) REST API as
 tools so an MCP client can drive Plane directly.

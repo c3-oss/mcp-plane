@@ -1,6 +1,7 @@
-# Documentation
+# Docs: mcp-plane
 
-Use this directory for project-specific deep dives, architecture notes, runbooks,
-and operational references after creating a repository from the template.
+[Project overview](../README.md)
 
-Keep the root `README.md` focused on quick start and everyday commands.
+- [Tool catalog](tools.md)
+- [Request flow and components](architecture.md)
+- [Verify a local build](verifying.md)
